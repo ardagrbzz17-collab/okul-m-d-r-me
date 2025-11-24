@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Öğretmenler Günü - Okul Müdürümüze Teşekkür</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: radial-gradient(circle at top, #d8ecff 0, #a7c7ff 35%, #1f3b5b 100%);
+    }
+
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: #fdfefe;
+      border-radius: 22px;
+      padding: 28px 26px 22px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+      position: relative;
+      overflow: hidden;
+      transform: translateY(14px);
+      opacity: 0;
+      animation: slideIn 0.7s ease-out forwards;
+    }
+
+    @keyframes slideIn {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: rgba(102, 153, 255, 0.25);
+      top: -90px;
+      right: -40px;
+      z-index: -1;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: rgba(9, 40, 86, 0.35);
+      bottom: -110px;
+      left: -40px;
+      z-index: -1;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #e2edff;
+      color: #12345a;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .badge span {
+      font-size: 16px;
+    }
+
+    h1 {
+      font-size: 26px;
+      color: #12304a;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 17px;
+      color: #2d4a6b;
+      margin-bottom: 18px;
+    }
+
+    .subtitle strong {
+      font-weight: 600;
+    }
+
+    .message {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #233549;
+      margin-bottom: 18px;
+      white-space: pre-line;
+    }
+
+    .quote {
+      font-size: 14px;
+      color: #4c627d;
+      font-style: italic;
+      border-left: 3px solid #81a3ff;
+      padding-left: 11px;
+      margin-bottom: 18px;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #2b3d54;
+      margin-top: 6px;
+    }
+
+    .signature {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .small-note {
+      font-size: 11px;
+      color: #6a7c92;
+      margin-top: 4px;
+    }
+
+    .logo-mark {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(129,163,255,0.6);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #12345a;
+      background: rgba(226,237,255,0.4);
+    }
+
+    @media (max-width: 650px) {
+      .card {
+        padding: 22px 18px 20px;
+        border-radius: 18px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      .subtitle {
+        font-size: 15px;
+      }
+      .message {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">
+      <span>🎓</span> 24 Kasım Öğretmenler Günü
+    </div>
+
+    <h1>Okul Müdürümüze Teşekkür Ederim</h1>
+    <div class="subtitle">
+      Sayın <strong>Zihni Hocam</strong>,
+    </div>
+
+    <div class="message">
+      Okulumuzda oluşturduğunuz güvenli, adil ve destekleyici ortam; biz öğrenciler için sadece bir eğitim kurumu
+      değil, aynı zamanda kendimizi geliştirebildiğimiz bir yuva anlamına geliyor.
+
+      Eğitim kadromuza verdiğiniz güçlü liderlik, her öğrencinin emeğini ve başarısını önemseyen yaklaşımınız ve 
+      her durumda sakin, çözüm odaklı duruşunuz bizlere hem güven hem de ilham veriyor.
+
+      Öğretmenler Günü vesilesiyle; okulumuza kattığınız vizyon, rehberliğiniz ve bizlere sunduğunuz tüm imkânlar için
+      saygı ve teşekkürlerimi sunarım.
+    </div>
+
+    <div class="quote">
+      “İyi bir okulun kalbinde, adaletle yöneten ve geleceğe inanan bir idareci vardır.”
+    </div>
+
+    <div class="footer">
+      <div>
+        <div class="signature">Saygılarımla, Arda GÜRBÜZ</div>
+        <div class="small-note">
+          Bu dijital tebrik sayfası, Öğretmenler Günü’nüzü kutlamak ve emeklerinize teşekkür etmek için Arda GÜRBÜZ tarafından hazırlanmıştır.
+        </div>
+      </div>
+      <div class="logo-mark">
+        Öğrenci Teşekkür Kartı
+      </div>
+    </div>
+  </div>
+</body>
+</html>
